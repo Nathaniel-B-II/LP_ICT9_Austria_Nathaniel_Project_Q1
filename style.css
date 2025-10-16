@@ -1,0 +1,97 @@
+body{
+	margin:;
+	padding:0;
+	box-sizing: border-box;
+	}
+
+body{
+	background-color: cadetblue;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.box {
+	margin-right:2000px;
+	border-color: black;
+	border: 10px;
+	padding: 10px;
+	background-color: black;
+	width:1501px;
+	height:70px;
+	text-align:left;
+	position: relative;
+  
+    position: absolute;
+  left: 0;
+      top: -10px; 
+ }
+
+.header {
+  word-spacing: 220px;
+}
+
+.box2 { 
+	border-color: lightblue;
+	background-color: lightblue;
+ 	 width: 1501px;         
+  	margin-top: 80px;    
+  	margin-right: 400px;     
+ 	 padding: 20px;
+  	height: 500px; 	
+	text-align: center;
+ }
+
+.box2-img {
+	width: 100px;
+	height: 100px;
+	border-radius: 50%;
+	margin-bottom: 15px;
+}
+
+.aboutmetitle {
+	background-color: lightblue;
+	text-align: center;
+	padding: 10px;
+	margin: 50px auto; 
+	border-radius: 10px 10px 0 0;
+	width: 800px;
+}
+
+.workstitle {
+	background-color: lightblue;
+	text-align: center;
+	padding: 10px;
+	margin: 50px auto; 
+	border-radius: 10px 10px 0 0;
+	width: 800px;
+
+
+}
+
+
+.contactme {
+	background-color: lightblue;
+	text-align: center;
+	padding: 10px;
+	margin: 50px auto; 
+	border-radius: 10px 10px 0 0;
+	width: 800px;
+
+
+}
+
+.contactform{
+	margin-left: 430px;
+	border-color: black;
+	border: 10px;
+	padding: 10px;
+	background-color: whitesmoke;
+	width:650px;
+	height:550px;
+	border-radius:10px;
+	text-align:center;
+ }
+
+.myworks2 {
+	text-align: center;
+
+}
